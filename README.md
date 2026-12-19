@@ -20,38 +20,42 @@ small FastAPI wrapper that you start from the included notebooks.
 
 ---
 
-## বাংলা সারসংক্ষেপ
+## Overview
 
-**OmniVoice Studio** হলো ওপেন-ওয়েট OmniVoice মডেলের জন্য একটি সম্পূর্ণ ফ্রি ওয়েব স্টুডিও।
-ব্রাউজার থেকে ভয়েস ক্লোনিং, ভয়েস ডিজাইন ও অটো ভয়েস—৬৪৬টি ভাষায়—ব্যবহার করা যায়।
-হোস্টেড সাইটটি শুধু স্ট্যাটিক ফ্রন্টএন্ড; আপনার নিজের ফ্রি Colab বা Kaggle T4 রানটাইমে
-নোটবুক চালালে যে পাবলিক URL পাওয়া যায়, সেটি সাইটের **Connect** ডায়ালগে বসালেই মডেলটি
-আপনার ব্রাউজারের জন্য কাজ শুরু করে।
+**OmniVoice Studio** is a complete, free web studio for the open-weight OmniVoice
+model. From the browser you can use voice cloning, voice design and auto voice in
+646 languages. The hosted site is only a static frontend: run the notebook in your
+own free Colab or Kaggle T4 runtime, then paste the public URL it prints into the
+site's **Connect** dialog.
 
-- **তিনটি মোড:** Voice Cloning (রেফারেন্স ক্লিপ + ঐচ্ছিক ট্রান্সক্রিপ্ট/Whisper), Voice Design
-  (gender, age, pitch, whisper, ১০টি ইংরেজি অ্যাকসেন্ট, ১২টি চীনা উপভাষা) এবং Auto।
-- **সম্পূর্ণ কন্ট্রোল:** `num_step`, `guidance_scale`, `t_shift`, temperature, layer penalty,
-  denoise, pre/postprocess, pad/fade, speed/duration, long-form chunking, seed—সবই সেটিংস ড্রয়ারে।
-- **ইনলাইন টুল:** ১৩টি নন-ভার্বাল ট্যাগ, পিনয়িন টোন ও CMU ফোনিম হেল্পার, টেক্সট নরমালাইজেশনের প্রিভিউ।
-- **প্রোগ্রেসিভ স্ট্রিমিং:** বাক্য সম্পূর্ণ ডিকোড হওয়ার পরই অডিও আসে—এটি সৎভাবে
-  “sentence-progressive” লেবেল করা, ফ্রেম-লেভেল স্ট্রিমিং নয়।
-- **ভয়েস লাইব্রেরি:** সেভ করা প্রম্পট ব্যবহার, `.pt` ডাউনলোড/ইমপোর্ট ও ডিলিট; নোটবুকের ডিস্ক
-  সাময়িক, তাই দরকারি প্রম্পট ডাউনলোড করে রাখুন।
-- **ব্যাচ:** ১–১৬টি রো-এর JSONL → একটি ZIP (`manifest.json` সহ); কোনো রো ভুল হলে আগে থেকেই
-  ভ্যালিডেশন ব্যর্থ হয়ে `Row N: …` এরর দেয়, আংশিক ZIP তৈরি হয় না।
-- **ডেভেলপার API:** OpenAI-সামঞ্জস্যপূর্ণ `/v1/audio/speech` ও `/v1/voices`, এবং
-  WebSocket `/v1/tts/stream`।
-- **MOCK মোড:** `MOCK=1` দিলে GPU ছাড়াই UI পরীক্ষা করা যায়; তখন সব অডিও স্পষ্টভাবে
-  লেবেল করা সিন্থেটিক টোন—কখনোই আসল বক্তৃতা নয়।
-- **আলাদা ডিজাইন:** “signal room” ধারণা—গাঢ় ink সারফেস, acid-lime ও aqua অ্যাকসেন্ট,
-  Space Grotesk / Inter / JetBrains Mono, স্থায়ী সাইডবার শেল, কাস্টম স্টেজ অর্ব ও ওয়েভফর্ম।
-  এটি অন্য কোনো ভয়েস স্টুডিওর রিস্কিন বা কপি নয়।
+- **Three modes:** Voice Cloning (reference clip plus optional transcript/Whisper),
+  Voice Design (gender, age, pitch, whisper, 10 English accents, 12 Chinese dialects)
+  and Auto.
+- **Full controls:** `num_step`, `guidance_scale`, `t_shift`, temperatures, layer
+  penalty, denoise, pre/postprocessing, pad/fade, speed/duration, long-form chunking
+  and seed — all in the settings drawer.
+- **Inline tools:** 13 non-verbal tags, pinyin tone and CMU phoneme helpers, and a
+  text-normalization preview.
+- **Progressive streaming:** audio arrives once each sentence finishes decoding —
+  honestly labelled **sentence-progressive**, not frame-level streaming.
+- **Voice library:** use, download, import and delete saved prompts. The notebook
+  disk is temporary, so download any prompts you want to keep.
+- **Batch:** 1–16 JSONL rows → one ZIP with `manifest.json`. Any invalid row fails
+  validation up front with a `Row N: …` error, and no partial ZIP is produced.
+- **Developer API:** OpenAI-compatible `/v1/audio/speech` and `/v1/voices`, plus
+  WebSocket `/v1/tts/stream`.
+- **MOCK mode:** `MOCK=1` lets you test the UI without a GPU. Every audio response
+  is a clearly labelled synthetic tone — never real speech.
+- **Distinct design:** a “signal room” concept — deep ink surfaces, acid-lime and
+  aqua accents, Space Grotesk / Inter / JetBrains Mono, a persistent sidebar shell,
+  and a custom stage orb and waveform. It is not a reskin or copy of another voice
+  studio.
 
-**সততার সাথে যাচাই:** ব্যাকএন্ডের ২৯টি টেস্ট (MOCK মোড), ফ্রন্টএন্ডের lint, ৮৫টি টেস্ট ও
-production build এই রিপোজিটরিতে সত্যিই চালানো হয়েছে। তবে আসল GPU-তে OmniVoice ইনফারেন্স,
-Colab/Kaggle নোটবুক রান, Whisper অটো-ট্রান্সক্রিপশন, MP3/FLAC/OGG এনকোডিং ও ব্রাউজারে ম্যানুয়াল
-ইন্টারঅ্যাকশন এখানে যাচাই করা সম্ভব হয়নি—বিস্তারিত নিচে
-[Verification status](#verification-status) দেখুন।
+**Verification:** the backend's 29 tests (MOCK mode), frontend lint, 85 tests and
+production build were actually run in this repository. Real OmniVoice inference on
+a GPU, running the Colab/Kaggle notebooks, Whisper auto-transcription,
+MP3/FLAC/OGG encoding and manual browser interaction could not be verified here.
+See [Verification status](#verification-status) for details.
 
 ---
 
