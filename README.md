@@ -217,22 +217,24 @@ behaviour, payload details and live-vs-mock table are in [`backend/README.md`](b
 The notebooks install the stack documented by upstream OmniVoice:
 
 ```bash
-# OmniVoice is audio-only and does not need torchvision. Remove any preinstalled copy
-# so transformers never imports a torchvision that may not match torch.
-pip uninstall -y torchvision
+# 1) PyTorch for CUDA 12.8
 pip install torch==2.8.0+cu128 torchaudio==2.8.0+cu128 \
   --extra-index-url https://download.pytorch.org/whl/cu128
+# 2) OmniVoice
 pip install "omnivoice[tn]"
-pip uninstall -y torchvision   # in case a dependency pulled it back in
+# 3) Replace any stale/mismatched torchvision with the exact wheel for torch 2.8.0+cu128
+pip uninstall -y torchvision
+pip install --force-reinstall --no-deps --no-cache-dir torchvision==0.23.0+cu128 \
+  --extra-index-url https://download.pytorch.org/whl/cu128
 ```
 
 **Troubleshooting `operator torchvision::nms does not exist`:** a preinstalled torchvision was
-built for a different torch. `transformers` imports torchvision whenever it is present, even for
-this audio-only model. Run `pip uninstall -y torchvision`, then **restart the runtime** (Colab:
-Runtime ▸ Restart session; Kaggle: restart kernel) and run from the top. The notebooks now remove
-torchvision automatically and verify `from transformers import HiggsAudioV2TokenizerModel`.
-If you need torchvision for other work in the same runtime, install the matching
-`torchvision==0.23.0+cu128` wheel instead.
+built for a different torch. `torchvision==0.23.0+cu128` is the matching wheel for
+`torch==2.8.0+cu128`. Run the uninstall and force-reinstall commands above, then **restart the
+runtime** (Colab: Runtime ▸ Restart session; Kaggle: restart kernel) and run from the top. The
+notebooks do this automatically and verify `torchvision.ops.nms` plus
+`from transformers import HiggsAudioV2TokenizerModel` in a fresh Python process before importing
+into the notebook kernel.
 
 The upstream README does **not** state a specific VRAM requirement; the notebooks target a
 16 GB T4 because that is the common free GPU, not because a fit was verified here. Check peak
