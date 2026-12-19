@@ -217,19 +217,22 @@ behaviour, payload details and live-vs-mock table are in [`backend/README.md`](b
 The notebooks install the stack documented by upstream OmniVoice:
 
 ```bash
+# OmniVoice is audio-only and does not need torchvision. Remove any preinstalled copy
+# so transformers never imports a torchvision that may not match torch.
+pip uninstall -y torchvision
 pip install torch==2.8.0+cu128 torchaudio==2.8.0+cu128 \
   --extra-index-url https://download.pytorch.org/whl/cu128
-# Colab/Kaggle often ship a torchvision built for a different torch; force the match:
-pip install --force-reinstall --no-deps torchvision==0.23.0+cu128 \
-  --extra-index-url https://download.pytorch.org/whl/cu128
 pip install "omnivoice[tn]"
+pip uninstall -y torchvision   # in case a dependency pulled it back in
 ```
 
-**Troubleshooting `operator torchvision::nms does not exist`:** this means torchvision was compiled
-for a different torch version. Run the `torchvision==0.23.0+cu128` command above, then **restart the
-runtime** (Colab: Runtime ▸ Restart session; Kaggle: restart kernel) and continue from the
-configuration cell. The notebooks now install this matching wheel automatically and verify
-`torchvision.ops.nms` after installation.
+**Troubleshooting `operator torchvision::nms does not exist`:** a preinstalled torchvision was
+built for a different torch. `transformers` imports torchvision whenever it is present, even for
+this audio-only model. Run `pip uninstall -y torchvision`, then **restart the runtime** (Colab:
+Runtime ▸ Restart session; Kaggle: restart kernel) and run from the top. The notebooks now remove
+torchvision automatically and verify `from transformers import HiggsAudioV2TokenizerModel`.
+If you need torchvision for other work in the same runtime, install the matching
+`torchvision==0.23.0+cu128` wheel instead.
 
 The upstream README does **not** state a specific VRAM requirement; the notebooks target a
 16 GB T4 because that is the common free GPU, not because a fit was verified here. Check peak

@@ -44,22 +44,32 @@ pip install omnivoice
 pip install "omnivoice[tn]"
 ```
 
-**torchvision pairing (notebook fix, added 2026-12-19):** a Colab run on Python 3.13
+**torchvision conflict (notebook fix, added 2026-12-19):** a Colab run on Python 3.13
 raised `RuntimeError: operator torchvision::nms does not exist`, followed by a
-`transformers` import failure for `HiggsAudioV2TokenizerModel`. That error means the
-runtime's torchvision was built against a different torch than the installed
-`2.8.0+cu128`. The matching official wheel is
-`torchvision==0.23.0+cu128` (cp313 manylinux wheel confirmed on the PyTorch cu128
-index). Both notebooks now force-install it and then check
-`from torchvision.ops import nms`:
+`transformers` import failure for `HiggsAudioV2TokenizerModel`. That error comes
+from a preinstalled torchvision built against a different torch. Inspecting
+`transformers 5.27.1` shows `processing_utils.py` → `image_utils.py` imports
+torchvision whenever it is installed, while the OmniVoice wheel (0.2.1) and its
+HiggsAudioV2 tokenizer path are audio-only and contain no torchvision references.
+A matching wheel exists (`torchvision==0.23.0+cu128` requires `torch==2.8.0`;
+cp313 manylinux wheel confirmed on the PyTorch cu128 index), but a matching-wheel
+pin alone did not clear the reported Colab error. The more robust fix used by
+both notebooks is to remove the optional package before and after installation,
+then verify the exact import path:
 
 ```bash
-pip install --force-reinstall --no-deps torchvision==0.23.0+cu128 --extra-index-url https://download.pytorch.org/whl/cu128
+pip uninstall -y torchvision
+pip install torch==2.8.0+cu128 torchaudio==2.8.0+cu128 --extra-index-url https://download.pytorch.org/whl/cu128
+pip install "omnivoice[tn]"
+pip uninstall -y torchvision
+# then in Python:
+# from transformers import HiggsAudioV2TokenizerModel
 ```
 
-After running that repair manually, restart the runtime before importing torch or
-omnivoice again. This pairing check was verified against the package index, but the
-full Colab run after the fix was not re-executed in this Termux environment.
+If torchvision is needed for other work in the same runtime, install
+`torchvision==0.23.0+cu128` instead and restart the runtime. Package metadata and
+the transformers/omnivoice import chain were verified here, but the full Colab
+run after the uninstall fix was still not re-executed in this Termux environment.
 
 Upstream also documents `pip install git+https://github.com/k2-fsa/OmniVoice.git`
 and `uv sync`. Apple Silicon uses `device_map="mps"`; Intel Arc XPU uses
