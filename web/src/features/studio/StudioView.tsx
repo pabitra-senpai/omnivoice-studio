@@ -11,6 +11,7 @@ import { mergeDraft } from '../../lib/draft'
 import { parseHistoryPayload } from '../../lib/history'
 import { isKnownLanguage, languageName } from '../../lib/languages'
 import { buildTTSRequest } from '../../lib/request'
+import { COLAB_URL, KAGGLE_NOTEBOOK_URL } from '../../lib/links'
 import { getItem, setItem, STORAGE_KEYS } from '../../lib/storage'
 import { ProgressivePlayer } from '../../lib/streamPlayer'
 import type { DesignOptions, GenerationSettings, Health, OutputTake, PromptMeta, StageError, StudioDraft, StudioIntent, StudioStatus, TakeRecord, ToastKind, TTSMode } from '../../lib/types'
@@ -520,8 +521,26 @@ export function StudioView({
           <div className="min-w-0 flex-1">
             <span className="notice-title">No studio server connected</span>
             <span className="block text-xs leading-relaxed">
-              You can write and tune everything offline — drafts stay in this browser. Start the free-GPU notebook and
-              connect its tunnel URL to generate.
+              You can write and tune everything offline — drafts stay in this browser. Start the free Colab or Kaggle
+              notebook and connect its tunnel URL to generate.
+            </span>
+            <span className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-[0.7rem] font-medium">
+              <a
+                href={COLAB_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="text-accent underline decoration-line-strong underline-offset-4 transition-colors hover:text-ink"
+              >
+                Open Colab notebook ↗
+              </a>
+              <a
+                href={KAGGLE_NOTEBOOK_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="text-aqua underline decoration-line-strong underline-offset-4 transition-colors hover:text-ink"
+              >
+                Kaggle notebook source ↗
+              </a>
             </span>
           </div>
           <button type="button" className="btn btn-primary min-h-[38px] shrink-0 px-3.5 py-1.5 text-xs" onClick={onOpenConnect}>

@@ -9,6 +9,12 @@
 
 **🌐 Live website:** <https://pabitra-senpai.github.io/omnivoice-studio/>
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pabitra-senpai/omnivoice-studio/blob/main/notebooks/omnivoice_colab.ipynb)
+[![Kaggle notebook](https://img.shields.io/badge/Kaggle-notebook-20BEFF?logo=kaggle&logoColor=white)](notebooks/omnivoice_kaggle.ipynb)
+
+Both **Google Colab** and **Kaggle** are supported. Use whichever free T4 GPU you
+can get; the notebooks start the same backend and print the same kind of tunnel URL.
+
 A browser studio for **OmniVoice** — voice cloning, voice design and auto voice in
 **646 languages** — with every decoding, sampling, timing and long-form control exposed.
 The website is a static PWA; the model runs on a **free Colab or Kaggle T4 GPU** through a
@@ -132,6 +138,9 @@ support and a local service worker for the built PWA. Design rationale and token
 - The first live run downloads several GB of wheels and model weights and can take several minutes.
 - Saved prompts live on the notebook disk and disappear when the runtime is recycled — download
   the `.pt` files you want to keep from **Voice library** and re-import them later.
+- **Colab persistence option:** set `MOUNT_DRIVE = True` in the Colab configuration cell to mount
+  Google Drive and store prompts in `/content/drive/MyDrive/omnivoice-prompts` across runtime resets.
+  Kaggle users can keep the repository output or download the `.pt` files.
 - Only clone voices you own or have explicit permission to use; disclose synthetic speech.
 
 ---
