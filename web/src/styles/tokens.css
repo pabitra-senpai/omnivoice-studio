@@ -1,0 +1,70 @@
+/* OmniVoice Studio — "signal room" design system.
+   Deep ink surfaces, one acid-lime signal colour, an aqua secondary.
+   Deliberately distinct from any other voice studio: mono-labelled controls,
+   app-shell sidebar, tactile stage orb, no editorial serif. */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #07090d;
+  --bg-2: #0a0e14;
+  --surface: #0f141d;
+  --surface-2: #151c28;
+  --surface-3: #1c2535;
+  --text: #eef0e8;
+  --muted: #8e99ac;
+  --faint: #5e6a7e;
+  --line: rgba(255, 255, 255, 0.075);
+  --line-strong: rgba(255, 255, 255, 0.15);
+  --accent: #c8f560;
+  --accent-strong: #ddff8f;
+  --accent-ink: #101502;
+  --accent-soft: rgba(200, 245, 96, 0.11);
+  --accent-glow: rgba(200, 245, 96, 0.22);
+  --accent-2: #5be4e8;
+  --accent-2-soft: rgba(91, 228, 232, 0.12);
+  --violet: #a79bff;
+  --good: #6ee7a8;
+  --warn: #ffd166;
+  --bad: #ff6b81;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
+  --shadow-soft: 0 8px 28px rgba(0, 0, 0, 0.25);
+  --glow: 0 0 60px rgba(200, 245, 96, 0.16);
+  --radius: 22px;
+  --radius-sm: 13px;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --ambient-a: rgba(200, 245, 96, 0.075);
+  --ambient-b: rgba(91, 228, 232, 0.075);
+  --sidebar-width: 268px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f1f0e9;
+  --bg-2: #f8f7f1;
+  --surface: #ffffff;
+  --surface-2: #f1f0e8;
+  --surface-3: #e7e5db;
+  --text: #131820;
+  --muted: #5d6778;
+  --faint: #8b94a3;
+  --line: rgba(19, 24, 32, 0.1);
+  --line-strong: rgba(19, 24, 32, 0.2);
+  --accent: #476f00;
+  --accent-strong: #335200;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(71, 111, 0, 0.1);
+  --accent-glow: rgba(71, 111, 0, 0.16);
+  --accent-2: #047b82;
+  --accent-2-soft: rgba(4, 123, 130, 0.1);
+  --violet: #5a4bd6;
+  --good: #0e7a4b;
+  --warn: #966300;
+  --bad: #bd2c45;
+  --shadow: 0 24px 60px rgba(37, 42, 30, 0.1);
+  --shadow-soft: 0 8px 24px rgba(37, 42, 30, 0.07);
+  --glow: 0 0 50px rgba(71, 111, 0, 0.1);
+  --ambient-a: rgba(71, 111, 0, 0.06);
+  --ambient-b: rgba(4, 123, 130, 0.06);
+}

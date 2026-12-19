@@ -1,0 +1,6 @@
+# Lightweight API wrapper. The heavy model stack (torch, omnivoice,
+# soundfile) is installed by the notebooks or by `pip install "omnivoice[tn]"`.
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.9
+pydantic>=2.7,<3.0

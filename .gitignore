@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+coverage/
+
+# Local saved voice prompts, reference clips and model artefacts.
+# Never commit user voices or downloaded weights.
+data/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.pcm
+secrets.*
+*.token
+*.pem
+
+# Notebook checkpoints / OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

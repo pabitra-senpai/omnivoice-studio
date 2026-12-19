@@ -1,0 +1,18 @@
+{
+  "name": "OmniVoice Studio",
+  "short_name": "OmniVoice",
+  "description": "A multilingual voice atelier: clone, design and generate speech with OmniVoice on a free Colab or Kaggle GPU.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

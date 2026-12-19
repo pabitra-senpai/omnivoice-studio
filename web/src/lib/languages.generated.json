@@ -1,0 +1,3232 @@
+[
+ {
+  "code": "en",
+  "name": "English",
+  "iso": "eng"
+ },
+ {
+  "code": "zh",
+  "name": "Chinese",
+  "iso": "cmn"
+ },
+ {
+  "code": "hi",
+  "name": "Hindi",
+  "iso": "hin"
+ },
+ {
+  "code": "bn",
+  "name": "Bengali",
+  "iso": "ben"
+ },
+ {
+  "code": "kbt",
+  "name": "Abadi",
+  "iso": "kbt"
+ },
+ {
+  "code": "ab",
+  "name": "Abkhazian",
+  "iso": "abk"
+ },
+ {
+  "code": "abr",
+  "name": "Abron",
+  "iso": "abr"
+ },
+ {
+  "code": "abn",
+  "name": "Abua",
+  "iso": "abn"
+ },
+ {
+  "code": "fub",
+  "name": "Adamawa Fulfulde",
+  "iso": "fub"
+ },
+ {
+  "code": "ady",
+  "name": "Adyghe",
+  "iso": "ady"
+ },
+ {
+  "code": "aal",
+  "name": "Afade",
+  "iso": "aal"
+ },
+ {
+  "code": "af",
+  "name": "Afrikaans",
+  "iso": "afr"
+ },
+ {
+  "code": "yay",
+  "name": "Agwagwune",
+  "iso": "yay"
+ },
+ {
+  "code": "ajg",
+  "name": "Aja (Benin)",
+  "iso": "ajg"
+ },
+ {
+  "code": "keu",
+  "name": "Akebu",
+  "iso": "keu"
+ },
+ {
+  "code": "ala",
+  "name": "Alago",
+  "iso": "ala"
+ },
+ {
+  "code": "sq",
+  "name": "Albanian",
+  "iso": "sqi"
+ },
+ {
+  "code": "arq",
+  "name": "Algerian Arabic",
+  "iso": "arq"
+ },
+ {
+  "code": "aao",
+  "name": "Algerian Saharan Arabic",
+  "iso": "aao"
+ },
+ {
+  "code": "qva",
+  "name": "Ambo-Pasco Quechua",
+  "iso": "qva"
+ },
+ {
+  "code": "abs",
+  "name": "Ambonese Malay",
+  "iso": "abs"
+ },
+ {
+  "code": "adx",
+  "name": "Amdo Tibetan",
+  "iso": "adx"
+ },
+ {
+  "code": "am",
+  "name": "Amharic",
+  "iso": "amh"
+ },
+ {
+  "code": "anw",
+  "name": "Anaang",
+  "iso": "anw"
+ },
+ {
+  "code": "anp",
+  "name": "Angika",
+  "iso": "anp"
+ },
+ {
+  "code": "xmv",
+  "name": "Antankarana Malagasy",
+  "iso": "xmv"
+ },
+ {
+  "code": "an",
+  "name": "Aragonese",
+  "iso": "arg"
+ },
+ {
+  "code": "aae",
+  "name": "Arbëreshë Albanian",
+  "iso": "aae"
+ },
+ {
+  "code": "qxu",
+  "name": "Arequipa-La Unión Quechua",
+  "iso": "qxu"
+ },
+ {
+  "code": "hy",
+  "name": "Armenian",
+  "iso": "hye"
+ },
+ {
+  "code": "ahs",
+  "name": "Ashe",
+  "iso": "ahs"
+ },
+ {
+  "code": "prq",
+  "name": "Ashéninka Perené",
+  "iso": "prq"
+ },
+ {
+  "code": "eiv",
+  "name": "Askopan",
+  "iso": "eiv"
+ },
+ {
+  "code": "as",
+  "name": "Assamese",
+  "iso": "asm"
+ },
+ {
+  "code": "ast",
+  "name": "Asturian",
+  "iso": "ast"
+ },
+ {
+  "code": "tay",
+  "name": "Atayal",
+  "iso": "tay"
+ },
+ {
+  "code": "awo",
+  "name": "Awak",
+  "iso": "awo"
+ },
+ {
+  "code": "quy",
+  "name": "Ayacucho Quechua",
+  "iso": "quy"
+ },
+ {
+  "code": "az",
+  "name": "Azerbaijani",
+  "iso": "aze"
+ },
+ {
+  "code": "bba",
+  "name": "Baatonum",
+  "iso": "bba"
+ },
+ {
+  "code": "bcy",
+  "name": "Bacama",
+  "iso": "bcy"
+ },
+ {
+  "code": "bde",
+  "name": "Bade",
+  "iso": "bde"
+ },
+ {
+  "code": "ksf",
+  "name": "Bafia",
+  "iso": "ksf"
+ },
+ {
+  "code": "bfd",
+  "name": "Bafut",
+  "iso": "bfd"
+ },
+ {
+  "code": "fui",
+  "name": "Bagirmi Fulfulde",
+  "iso": "fui"
+ },
+ {
+  "code": "bqg",
+  "name": "Bago-Kusuntu",
+  "iso": "bqg"
+ },
+ {
+  "code": "abv",
+  "name": "Baharna Arabic",
+  "iso": "abv"
+ },
+ {
+  "code": "bkh",
+  "name": "Bakoko",
+  "iso": "bkh"
+ },
+ {
+  "code": "bjt",
+  "name": "Balanta-Ganja",
+  "iso": "bjt"
+ },
+ {
+  "code": "bft",
+  "name": "Balti",
+  "iso": "bft"
+ },
+ {
+  "code": "bce",
+  "name": "Bamenyam",
+  "iso": "bce"
+ },
+ {
+  "code": "bax",
+  "name": "Bamun",
+  "iso": "bax"
+ },
+ {
+  "code": "bsj",
+  "name": "Bangwinji",
+  "iso": "bsj"
+ },
+ {
+  "code": "bjn",
+  "name": "Banjar",
+  "iso": "bjn"
+ },
+ {
+  "code": "abb",
+  "name": "Bankon",
+  "iso": "abb"
+ },
+ {
+  "code": "bci",
+  "name": "Baoulé",
+  "iso": "bci"
+ },
+ {
+  "code": "bhr",
+  "name": "Bara Malagasy",
+  "iso": "bhr"
+ },
+ {
+  "code": "bjk",
+  "name": "Barok",
+  "iso": "bjk"
+ },
+ {
+  "code": "bas",
+  "name": "Basa (Cameroon)",
+  "iso": "bas"
+ },
+ {
+  "code": "bzw",
+  "name": "Basa (Nigeria)",
+  "iso": "bzw"
+ },
+ {
+  "code": "ba",
+  "name": "Bashkir",
+  "iso": "bak"
+ },
+ {
+  "code": "eu",
+  "name": "Basque",
+  "iso": "eus"
+ },
+ {
+  "code": "btm",
+  "name": "Batak Mandailing",
+  "iso": "btm"
+ },
+ {
+  "code": "bnm",
+  "name": "Batanga",
+  "iso": "bnm"
+ },
+ {
+  "code": "btv",
+  "name": "Bateri",
+  "iso": "btv"
+ },
+ {
+  "code": "bbl",
+  "name": "Bats",
+  "iso": "bbl"
+ },
+ {
+  "code": "bda",
+  "name": "Bayot",
+  "iso": "bda"
+ },
+ {
+  "code": "beb",
+  "name": "Bebele",
+  "iso": "beb"
+ },
+ {
+  "code": "be",
+  "name": "Belarusian",
+  "iso": "bel"
+ },
+ {
+  "code": "bew",
+  "name": "Betawi",
+  "iso": "bew"
+ },
+ {
+  "code": "bhb",
+  "name": "Bhili",
+  "iso": "bhb"
+ },
+ {
+  "code": "bho",
+  "name": "Bhojpuri",
+  "iso": "bho"
+ },
+ {
+  "code": "bxf",
+  "name": "Bilur",
+  "iso": "bxf"
+ },
+ {
+  "code": "bhp",
+  "name": "Bima",
+  "iso": "bhp"
+ },
+ {
+  "code": "brx",
+  "name": "Bodo",
+  "iso": "brx"
+ },
+ {
+  "code": "bux",
+  "name": "Boghom",
+  "iso": "bux"
+ },
+ {
+  "code": "bky",
+  "name": "Bokyi",
+  "iso": "bky"
+ },
+ {
+  "code": "bmq",
+  "name": "Bomu",
+  "iso": "bmq"
+ },
+ {
+  "code": "bou",
+  "name": "Bondei",
+  "iso": "bou"
+ },
+ {
+  "code": "fue",
+  "name": "Borgu Fulfulde",
+  "iso": "fue"
+ },
+ {
+  "code": "bs",
+  "name": "Bosnian",
+  "iso": "bos"
+ },
+ {
+  "code": "brh",
+  "name": "Brahui",
+  "iso": "brh"
+ },
+ {
+  "code": "bra",
+  "name": "Braj",
+  "iso": "bra"
+ },
+ {
+  "code": "br",
+  "name": "Breton",
+  "iso": "bre"
+ },
+ {
+  "code": "bdm",
+  "name": "Buduma",
+  "iso": "bdm"
+ },
+ {
+  "code": "bug",
+  "name": "Buginese",
+  "iso": "bug"
+ },
+ {
+  "code": "bhh",
+  "name": "Bukharic",
+  "iso": "bhh"
+ },
+ {
+  "code": "bg",
+  "name": "Bulgarian",
+  "iso": "bul"
+ },
+ {
+  "code": "bum",
+  "name": "Bulu (Cameroon)",
+  "iso": "bum"
+ },
+ {
+  "code": "bns",
+  "name": "Bundeli",
+  "iso": "bns"
+ },
+ {
+  "code": "bnn",
+  "name": "Bunun",
+  "iso": "bnn"
+ },
+ {
+  "code": "bwr",
+  "name": "Bura-Pabir",
+  "iso": "bwr"
+ },
+ {
+  "code": "bys",
+  "name": "Burak",
+  "iso": "bys"
+ },
+ {
+  "code": "my",
+  "name": "Burmese",
+  "iso": "mya"
+ },
+ {
+  "code": "bsk",
+  "name": "Burushaski",
+  "iso": "bsk"
+ },
+ {
+  "code": "miu",
+  "name": "Cacaloxtepec Mixtec",
+  "iso": "miu"
+ },
+ {
+  "code": "qvl",
+  "name": "Cajatambo North Lima Quechua",
+  "iso": "qvl"
+ },
+ {
+  "code": "cky",
+  "name": "Cakfem-Mushere",
+  "iso": "cky"
+ },
+ {
+  "code": "wes",
+  "name": "Cameroon Pidgin",
+  "iso": "wes"
+ },
+ {
+  "code": "sro",
+  "name": "Campidanese Sardinian",
+  "iso": "sro"
+ },
+ {
+  "code": "yue",
+  "name": "Cantonese",
+  "iso": "yue"
+ },
+ {
+  "code": "ca",
+  "name": "Catalan",
+  "iso": "cat"
+ },
+ {
+  "code": "ceb",
+  "name": "Cebuano",
+  "iso": "ceb"
+ },
+ {
+  "code": "cen",
+  "name": "Cen",
+  "iso": "cen"
+ },
+ {
+  "code": "ckb",
+  "name": "Central Kurdish",
+  "iso": "ckb"
+ },
+ {
+  "code": "nhn",
+  "name": "Central Nahuatl",
+  "iso": "nhn"
+ },
+ {
+  "code": "pbs",
+  "name": "Central Pame",
+  "iso": "pbs"
+ },
+ {
+  "code": "pst",
+  "name": "Central Pashto",
+  "iso": "pst"
+ },
+ {
+  "code": "ncx",
+  "name": "Central Puebla Nahuatl",
+  "iso": "ncx"
+ },
+ {
+  "code": "tar",
+  "name": "Central Tarahumara",
+  "iso": "tar"
+ },
+ {
+  "code": "esu",
+  "name": "Central Yupik",
+  "iso": "esu"
+ },
+ {
+  "code": "fuq",
+  "name": "Central-Eastern Niger Fulfulde",
+  "iso": "fuq"
+ },
+ {
+  "code": "shu",
+  "name": "Chadian Arabic",
+  "iso": "shu"
+ },
+ {
+  "code": "ny",
+  "name": "Chichewa",
+  "iso": "nya"
+ },
+ {
+  "code": "zpv",
+  "name": "Chichicapan Zapotec",
+  "iso": "zpv"
+ },
+ {
+  "code": "cgg",
+  "name": "Chiga",
+  "iso": "cgg"
+ },
+ {
+  "code": "zoh",
+  "name": "Chimalapa Zoque",
+  "iso": "zoh"
+ },
+ {
+  "code": "qug",
+  "name": "Chimborazo Highland Quichua",
+  "iso": "qug"
+ },
+ {
+  "code": "qxa",
+  "name": "Chiquián Ancash Quechua",
+  "iso": "qxa"
+ },
+ {
+  "code": "the",
+  "name": "Chitwania Tharu",
+  "iso": "the"
+ },
+ {
+  "code": "cjk",
+  "name": "Chokwe",
+  "iso": "cjk"
+ },
+ {
+  "code": "cv",
+  "name": "Chuvash",
+  "iso": "chv"
+ },
+ {
+  "code": "ckl",
+  "name": "Cibak",
+  "iso": "ckl"
+ },
+ {
+  "code": "kjc",
+  "name": "Coastal Konjo",
+  "iso": "kjc"
+ },
+ {
+  "code": "zoc",
+  "name": "Copainalá Zoque",
+  "iso": "zoc"
+ },
+ {
+  "code": "kw",
+  "name": "Cornish",
+  "iso": "cor"
+ },
+ {
+  "code": "qwa",
+  "name": "Corongo Ancash Quechua",
+  "iso": "qwa"
+ },
+ {
+  "code": "hr",
+  "name": "Croatian",
+  "iso": "hrv"
+ },
+ {
+  "code": "mfn",
+  "name": "Cross River Mbembe",
+  "iso": "mfn"
+ },
+ {
+  "code": "xtu",
+  "name": "Cuyamecalco Mixtec",
+  "iso": "xtu"
+ },
+ {
+  "code": "cs",
+  "name": "Czech",
+  "iso": "ces"
+ },
+ {
+  "code": "dbd",
+  "name": "Dadiya",
+  "iso": "dbd"
+ },
+ {
+  "code": "dag",
+  "name": "Dagbani",
+  "iso": "dag"
+ },
+ {
+  "code": "dml",
+  "name": "Dameli",
+  "iso": "dml"
+ },
+ {
+  "code": "da",
+  "name": "Danish",
+  "iso": "dan"
+ },
+ {
+  "code": "dar",
+  "name": "Dargwa",
+  "iso": "dar"
+ },
+ {
+  "code": "dzg",
+  "name": "Dazaga",
+  "iso": "dzg"
+ },
+ {
+  "code": "dcc",
+  "name": "Deccan",
+  "iso": "dcc"
+ },
+ {
+  "code": "deg",
+  "name": "Degema",
+  "iso": "deg"
+ },
+ {
+  "code": "kna",
+  "name": "Dera (Nigeria)",
+  "iso": "kna"
+ },
+ {
+  "code": "dgh",
+  "name": "Dghwede",
+  "iso": "dgh"
+ },
+ {
+  "code": "mki",
+  "name": "Dhatki",
+  "iso": "mki"
+ },
+ {
+  "code": "dv",
+  "name": "Dhivehi",
+  "iso": "div"
+ },
+ {
+  "code": "adf",
+  "name": "Dhofari Arabic",
+  "iso": "adf"
+ },
+ {
+  "code": "cfa",
+  "name": "Dijim-Bwilim",
+  "iso": "cfa"
+ },
+ {
+  "code": "dgo",
+  "name": "Dogri",
+  "iso": "dgo"
+ },
+ {
+  "code": "dmk",
+  "name": "Domaaki",
+  "iso": "dmk"
+ },
+ {
+  "code": "dty",
+  "name": "Dotyali",
+  "iso": "dty"
+ },
+ {
+  "code": "dua",
+  "name": "Duala",
+  "iso": "dua"
+ },
+ {
+  "code": "nl",
+  "name": "Dutch",
+  "iso": "nld"
+ },
+ {
+  "code": "ldb",
+  "name": "Dũya",
+  "iso": "ldb"
+ },
+ {
+  "code": "dyu",
+  "name": "Dyula",
+  "iso": "dyu"
+ },
+ {
+  "code": "bgp",
+  "name": "Eastern Balochi",
+  "iso": "bgp"
+ },
+ {
+  "code": "gui",
+  "name": "Eastern Bolivian Guaraní",
+  "iso": "gui"
+ },
+ {
+  "code": "avl",
+  "name": "Eastern Egyptian Bedawi Arabic",
+  "iso": "avl"
+ },
+ {
+  "code": "kqo",
+  "name": "Eastern Krahn",
+  "iso": "kqo"
+ },
+ {
+  "code": "mhr",
+  "name": "Eastern Mari",
+  "iso": "mhr"
+ },
+ {
+  "code": "ydd",
+  "name": "Eastern Yiddish",
+  "iso": "ydd"
+ },
+ {
+  "code": "ebr",
+  "name": "Ebrié",
+  "iso": "ebr"
+ },
+ {
+  "code": "ego",
+  "name": "Eggon",
+  "iso": "ego"
+ },
+ {
+  "code": "arz",
+  "name": "Egyptian Arabic",
+  "iso": "arz"
+ },
+ {
+  "code": "etu",
+  "name": "Ejagham",
+  "iso": "etu"
+ },
+ {
+  "code": "elm",
+  "name": "Eleme",
+  "iso": "elm"
+ },
+ {
+  "code": "afo",
+  "name": "Eloyi",
+  "iso": "afo"
+ },
+ {
+  "code": "ebu",
+  "name": "Embu",
+  "iso": "ebu"
+ },
+ {
+  "code": "myv",
+  "name": "Erzya",
+  "iso": "myv"
+ },
+ {
+  "code": "ish",
+  "name": "Esan",
+  "iso": "ish"
+ },
+ {
+  "code": "eo",
+  "name": "Esperanto",
+  "iso": "epo"
+ },
+ {
+  "code": "et",
+  "name": "Estonian",
+  "iso": "est"
+ },
+ {
+  "code": "eto",
+  "name": "Eton (Cameroon)",
+  "iso": "eto"
+ },
+ {
+  "code": "ewo",
+  "name": "Ewondo",
+  "iso": "ewo"
+ },
+ {
+  "code": "ext",
+  "name": "Extremaduran",
+  "iso": "ext"
+ },
+ {
+  "code": "fan",
+  "name": "Fang (Equatorial Guinea)",
+  "iso": "fan"
+ },
+ {
+  "code": "fat",
+  "name": "Fanti",
+  "iso": "fat"
+ },
+ {
+  "code": "gur",
+  "name": "Farefare",
+  "iso": "gur"
+ },
+ {
+  "code": "fmp",
+  "name": "Fe'fe'",
+  "iso": "fmp"
+ },
+ {
+  "code": "fil",
+  "name": "Filipino",
+  "iso": "fil"
+ },
+ {
+  "code": "tlp",
+  "name": "Filomena Mata-Coahuitlán Totonac",
+  "iso": "tlp"
+ },
+ {
+  "code": "fi",
+  "name": "Finnish",
+  "iso": "fin"
+ },
+ {
+  "code": "fip",
+  "name": "Fipa",
+  "iso": "fip"
+ },
+ {
+  "code": "fr",
+  "name": "French",
+  "iso": "fra"
+ },
+ {
+  "code": "ff",
+  "name": "Fulah",
+  "iso": "ful"
+ },
+ {
+  "code": "gl",
+  "name": "Galician",
+  "iso": "glg"
+ },
+ {
+  "code": "wof",
+  "name": "Gambian Wolof",
+  "iso": "wof"
+ },
+ {
+  "code": "lg",
+  "name": "Ganda",
+  "iso": "lug"
+ },
+ {
+  "code": "gbm",
+  "name": "Garhwali",
+  "iso": "gbm"
+ },
+ {
+  "code": "gwt",
+  "name": "Gawar-Bati",
+  "iso": "gwt"
+ },
+ {
+  "code": "gwc",
+  "name": "Gawri",
+  "iso": "gwc"
+ },
+ {
+  "code": "gbr",
+  "name": "Gbagyi",
+  "iso": "gbr"
+ },
+ {
+  "code": "gby",
+  "name": "Gbari",
+  "iso": "gby"
+ },
+ {
+  "code": "gyz",
+  "name": "Geji",
+  "iso": "gyz"
+ },
+ {
+  "code": "gej",
+  "name": "Gen",
+  "iso": "gej"
+ },
+ {
+  "code": "ka",
+  "name": "Georgian",
+  "iso": "kat"
+ },
+ {
+  "code": "de",
+  "name": "German",
+  "iso": "deu"
+ },
+ {
+  "code": "ges",
+  "name": "Geser-Gorom",
+  "iso": "ges"
+ },
+ {
+  "code": "aln",
+  "name": "Gheg Albanian",
+  "iso": "aln"
+ },
+ {
+  "code": "bbj",
+  "name": "Ghomálá'",
+  "iso": "bbj"
+ },
+ {
+  "code": "gid",
+  "name": "Gidar",
+  "iso": "gid"
+ },
+ {
+  "code": "glw",
+  "name": "Glavda",
+  "iso": "glw"
+ },
+ {
+  "code": "gom",
+  "name": "Goan Konkani",
+  "iso": "gom"
+ },
+ {
+  "code": "gig",
+  "name": "Goaria",
+  "iso": "gig"
+ },
+ {
+  "code": "ank",
+  "name": "Goemai",
+  "iso": "ank"
+ },
+ {
+  "code": "gol",
+  "name": "Gola",
+  "iso": "gol"
+ },
+ {
+  "code": "el",
+  "name": "Greek",
+  "iso": "ell"
+ },
+ {
+  "code": "gn",
+  "name": "Guarani",
+  "iso": "grn"
+ },
+ {
+  "code": "gdf",
+  "name": "Guduf-Gava",
+  "iso": "gdf"
+ },
+ {
+  "code": "amu",
+  "name": "Guerrero Amuzgo",
+  "iso": "amu"
+ },
+ {
+  "code": "gu",
+  "name": "Gujarati",
+  "iso": "guj"
+ },
+ {
+  "code": "gju",
+  "name": "Gujari",
+  "iso": "gju"
+ },
+ {
+  "code": "afb",
+  "name": "Gulf Arabic",
+  "iso": "afb"
+ },
+ {
+  "code": "ggg",
+  "name": "Gurgula",
+  "iso": "ggg"
+ },
+ {
+  "code": "guz",
+  "name": "Gusii",
+  "iso": "guz"
+ },
+ {
+  "code": "gsl",
+  "name": "Gusilay",
+  "iso": "gsl"
+ },
+ {
+  "code": "gwe",
+  "name": "Gweno",
+  "iso": "gwe"
+ },
+ {
+  "code": "ztu",
+  "name": "Güilá Zapotec",
+  "iso": "ztu"
+ },
+ {
+  "code": "hoj",
+  "name": "Hadothi",
+  "iso": "hoj"
+ },
+ {
+  "code": "hah",
+  "name": "Hahon",
+  "iso": "hah"
+ },
+ {
+  "code": "ht",
+  "name": "Haitian",
+  "iso": "hat"
+ },
+ {
+  "code": "cnh",
+  "name": "Hakha Chin",
+  "iso": "cnh"
+ },
+ {
+  "code": "hao",
+  "name": "Hakö",
+  "iso": "hao"
+ },
+ {
+  "code": "hla",
+  "name": "Halia",
+  "iso": "hla"
+ },
+ {
+  "code": "ha",
+  "name": "Hausa",
+  "iso": "hau"
+ },
+ {
+  "code": "haw",
+  "name": "Hawaiian",
+  "iso": "haw"
+ },
+ {
+  "code": "haz",
+  "name": "Hazaragi",
+  "iso": "haz"
+ },
+ {
+  "code": "he",
+  "name": "Hebrew",
+  "iso": "heb"
+ },
+ {
+  "code": "hem",
+  "name": "Hemba",
+  "iso": "hem"
+ },
+ {
+  "code": "hz",
+  "name": "Herero",
+  "iso": "her"
+ },
+ {
+  "code": "kjk",
+  "name": "Highland Konjo",
+  "iso": "kjk"
+ },
+ {
+  "code": "acw",
+  "name": "Hijazi Arabic",
+  "iso": "acw"
+ },
+ {
+  "code": "var",
+  "name": "Huarijio",
+  "iso": "var"
+ },
+ {
+  "code": "mau",
+  "name": "Huautla Mazatec",
+  "iso": "mau"
+ },
+ {
+  "code": "nhq",
+  "name": "Huaxcaleca Nahuatl",
+  "iso": "nhq"
+ },
+ {
+  "code": "hbb",
+  "name": "Huba",
+  "iso": "hbb"
+ },
+ {
+  "code": "mxs",
+  "name": "Huitepec Mixtec",
+  "iso": "mxs"
+ },
+ {
+  "code": "hul",
+  "name": "Hula",
+  "iso": "hul"
+ },
+ {
+  "code": "hu",
+  "name": "Hungarian",
+  "iso": "hun"
+ },
+ {
+  "code": "hkk",
+  "name": "Hunjara-Kaina Ke",
+  "iso": "hkk"
+ },
+ {
+  "code": "hwo",
+  "name": "Hwana",
+  "iso": "hwo"
+ },
+ {
+  "code": "ibb",
+  "name": "Ibibio",
+  "iso": "ibb"
+ },
+ {
+  "code": "is",
+  "name": "Icelandic",
+  "iso": "isl"
+ },
+ {
+  "code": "ida",
+  "name": "Idakho-Isukha-Tiriki",
+  "iso": "ida"
+ },
+ {
+  "code": "idu",
+  "name": "Idoma",
+  "iso": "idu"
+ },
+ {
+  "code": "ig",
+  "name": "Igbo",
+  "iso": "ibo"
+ },
+ {
+  "code": "ahl",
+  "name": "Igo",
+  "iso": "ahl"
+ },
+ {
+  "code": "kpo",
+  "name": "Ikposo",
+  "iso": "kpo"
+ },
+ {
+  "code": "ikw",
+  "name": "Ikwere",
+  "iso": "ikw"
+ },
+ {
+  "code": "qvi",
+  "name": "Imbabura Highland Quichua",
+  "iso": "qvi"
+ },
+ {
+  "code": "id",
+  "name": "Indonesian",
+  "iso": "ind"
+ },
+ {
+  "code": "mvy",
+  "name": "Indus Kohistani",
+  "iso": "mvy"
+ },
+ {
+  "code": "ia",
+  "name": "Interlingua (International Auxiliary Language Association)",
+  "iso": "ina"
+ },
+ {
+  "code": "ik",
+  "name": "Inupiaq",
+  "iso": "ipk"
+ },
+ {
+  "code": "ga",
+  "name": "Irish",
+  "iso": "gle"
+ },
+ {
+  "code": "os",
+  "name": "Iron Ossetic",
+  "iso": "oss"
+ },
+ {
+  "code": "its",
+  "name": "Isekiri",
+  "iso": "its"
+ },
+ {
+  "code": "iso",
+  "name": "Isoko",
+  "iso": "iso"
+ },
+ {
+  "code": "it",
+  "name": "Italian",
+  "iso": "ita"
+ },
+ {
+  "code": "itw",
+  "name": "Ito",
+  "iso": "itw"
+ },
+ {
+  "code": "itz",
+  "name": "Itzá",
+  "iso": "itz"
+ },
+ {
+  "code": "vmj",
+  "name": "Ixtayutla Mixtec",
+  "iso": "vmj"
+ },
+ {
+  "code": "ijc",
+  "name": "Izon",
+  "iso": "ijc"
+ },
+ {
+  "code": "jax",
+  "name": "Jambi Malay",
+  "iso": "jax"
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "iso": "jpn"
+ },
+ {
+  "code": "jqr",
+  "name": "Jaqaru",
+  "iso": "jqr"
+ },
+ {
+  "code": "qxw",
+  "name": "Jauja Wanca Quechua",
+  "iso": "qxw"
+ },
+ {
+  "code": "jns",
+  "name": "Jaunsari",
+  "iso": "jns"
+ },
+ {
+  "code": "jv",
+  "name": "Javanese",
+  "iso": "jav"
+ },
+ {
+  "code": "juo",
+  "name": "Jiba",
+  "iso": "juo"
+ },
+ {
+  "code": "kaj",
+  "name": "Jju",
+  "iso": "kaj"
+ },
+ {
+  "code": "aju",
+  "name": "Judeo-Moroccan Arabic",
+  "iso": "aju"
+ },
+ {
+  "code": "vmc",
+  "name": "Juxtlahuaca Mixtec",
+  "iso": "vmc"
+ },
+ {
+  "code": "kbd",
+  "name": "Kabardian",
+  "iso": "kbd"
+ },
+ {
+  "code": "lkb",
+  "name": "Kabras",
+  "iso": "lkb"
+ },
+ {
+  "code": "kea",
+  "name": "Kabuverdianu",
+  "iso": "kea"
+ },
+ {
+  "code": "kab",
+  "name": "Kabyle",
+  "iso": "kab"
+ },
+ {
+  "code": "gjk",
+  "name": "Kachi Koli",
+  "iso": "gjk"
+ },
+ {
+  "code": "ckr",
+  "name": "Kairak",
+  "iso": "ckr"
+ },
+ {
+  "code": "ijn",
+  "name": "Kalabari",
+  "iso": "ijn"
+ },
+ {
+  "code": "kls",
+  "name": "Kalasha",
+  "iso": "kls"
+ },
+ {
+  "code": "kln",
+  "name": "Kalenjin",
+  "iso": "kln"
+ },
+ {
+  "code": "xka",
+  "name": "Kalkoti",
+  "iso": "xka"
+ },
+ {
+  "code": "kam",
+  "name": "Kamba",
+  "iso": "kam"
+ },
+ {
+  "code": "kcq",
+  "name": "Kamo",
+  "iso": "kcq"
+ },
+ {
+  "code": "bjj",
+  "name": "Kanauji",
+  "iso": "bjj"
+ },
+ {
+  "code": "kbl",
+  "name": "Kanembu",
+  "iso": "kbl"
+ },
+ {
+  "code": "kn",
+  "name": "Kannada",
+  "iso": "kan"
+ },
+ {
+  "code": "kai",
+  "name": "Karekare",
+  "iso": "kai"
+ },
+ {
+  "code": "ks",
+  "name": "Kashmiri",
+  "iso": "kas"
+ },
+ {
+  "code": "tkt",
+  "name": "Kathoriya Tharu",
+  "iso": "tkt"
+ },
+ {
+  "code": "bsh",
+  "name": "Kati",
+  "iso": "bsh"
+ },
+ {
+  "code": "kk",
+  "name": "Kazakh",
+  "iso": "kaz"
+ },
+ {
+  "code": "eyo",
+  "name": "Keiyo",
+  "iso": "eyo"
+ },
+ {
+  "code": "khg",
+  "name": "Khams Tibetan",
+  "iso": "khg"
+ },
+ {
+  "code": "ogo",
+  "name": "Khana",
+  "iso": "ogo"
+ },
+ {
+  "code": "xhe",
+  "name": "Khetrani",
+  "iso": "xhe"
+ },
+ {
+  "code": "km",
+  "name": "Khmer",
+  "iso": "khm"
+ },
+ {
+  "code": "khw",
+  "name": "Khowar",
+  "iso": "khw"
+ },
+ {
+  "code": "zga",
+  "name": "Kinga",
+  "iso": "zga"
+ },
+ {
+  "code": "kfk",
+  "name": "Kinnauri",
+  "iso": "kfk"
+ },
+ {
+  "code": "rw",
+  "name": "Kinyarwanda",
+  "iso": "kin"
+ },
+ {
+  "code": "ky",
+  "name": "Kirghiz",
+  "iso": "kir"
+ },
+ {
+  "code": "fkk",
+  "name": "Kirya-Konzəl",
+  "iso": "fkk"
+ },
+ {
+  "code": "thq",
+  "name": "Kochila Tharu",
+  "iso": "thq"
+ },
+ {
+  "code": "plk",
+  "name": "Kohistani Shina",
+  "iso": "plk"
+ },
+ {
+  "code": "bcs",
+  "name": "Kohumono",
+  "iso": "bcs"
+ },
+ {
+  "code": "trp",
+  "name": "Kok Borok",
+  "iso": "trp"
+ },
+ {
+  "code": "kol",
+  "name": "Kol (Papua New Guinea)",
+  "iso": "kol"
+ },
+ {
+  "code": "bkm",
+  "name": "Kom (Cameroon)",
+  "iso": "bkm"
+ },
+ {
+  "code": "kmy",
+  "name": "Koma",
+  "iso": "kmy"
+ },
+ {
+  "code": "knn",
+  "name": "Konkani",
+  "iso": "knn"
+ },
+ {
+  "code": "koo",
+  "name": "Konzo",
+  "iso": "koo"
+ },
+ {
+  "code": "ko",
+  "name": "Korean",
+  "iso": "kor"
+ },
+ {
+  "code": "kfp",
+  "name": "Korwa",
+  "iso": "kfp"
+ },
+ {
+  "code": "kfe",
+  "name": "Kota (India)",
+  "iso": "kfe"
+ },
+ {
+  "code": "eko",
+  "name": "Koti",
+  "iso": "eko"
+ },
+ {
+  "code": "ksd",
+  "name": "Kuanua",
+  "iso": "ksd"
+ },
+ {
+  "code": "kj",
+  "name": "Kuanyama",
+  "iso": "kua"
+ },
+ {
+  "code": "uki",
+  "name": "Kui (India)",
+  "iso": "uki"
+ },
+ {
+  "code": "bbu",
+  "name": "Kulung (Nigeria)",
+  "iso": "bbu"
+ },
+ {
+  "code": "kto",
+  "name": "Kuot",
+  "iso": "kto"
+ },
+ {
+  "code": "kuh",
+  "name": "Kushi",
+  "iso": "kuh"
+ },
+ {
+  "code": "kwm",
+  "name": "Kwambi",
+  "iso": "kwm"
+ },
+ {
+  "code": "nmg",
+  "name": "Kwasio",
+  "iso": "nmg"
+ },
+ {
+  "code": "lla",
+  "name": "Lala-Roba",
+  "iso": "lla"
+ },
+ {
+  "code": "hia",
+  "name": "Lamang",
+  "iso": "hia"
+ },
+ {
+  "code": "lo",
+  "name": "Lao",
+  "iso": "lao"
+ },
+ {
+  "code": "alo",
+  "name": "Larike-Wakasihu",
+  "iso": "alo"
+ },
+ {
+  "code": "lss",
+  "name": "Lasi",
+  "iso": "lss"
+ },
+ {
+  "code": "ltg",
+  "name": "Latgalian",
+  "iso": "ltg"
+ },
+ {
+  "code": "lv",
+  "name": "Latvian",
+  "iso": "lav"
+ },
+ {
+  "code": "apc",
+  "name": "Levantine Arabic",
+  "iso": "apc"
+ },
+ {
+  "code": "ste",
+  "name": "Liana-Seti",
+  "iso": "ste"
+ },
+ {
+  "code": "xpe",
+  "name": "Liberia Kpelle",
+  "iso": "xpe"
+ },
+ {
+  "code": "lir",
+  "name": "Liberian English",
+  "iso": "lir"
+ },
+ {
+  "code": "ayl",
+  "name": "Libyan Arabic",
+  "iso": "ayl"
+ },
+ {
+  "code": "lij",
+  "name": "Ligurian",
+  "iso": "lij"
+ },
+ {
+  "code": "mgi",
+  "name": "Lijili",
+  "iso": "mgi"
+ },
+ {
+  "code": "ln",
+  "name": "Lingala",
+  "iso": "lin"
+ },
+ {
+  "code": "lt",
+  "name": "Lithuanian",
+  "iso": "lit"
+ },
+ {
+  "code": "lrk",
+  "name": "Loarki",
+  "iso": "lrk"
+ },
+ {
+  "code": "rag",
+  "name": "Logooli",
+  "iso": "rag"
+ },
+ {
+  "code": "src",
+  "name": "Logudorese Sardinian",
+  "iso": "src"
+ },
+ {
+  "code": "qvj",
+  "name": "Loja Highland Quichua",
+  "iso": "qvj"
+ },
+ {
+  "code": "loa",
+  "name": "Loloda",
+  "iso": "loa"
+ },
+ {
+  "code": "lnu",
+  "name": "Longuda",
+  "iso": "lnu"
+ },
+ {
+  "code": "ztp",
+  "name": "Loxicha Zapotec",
+  "iso": "ztp"
+ },
+ {
+  "code": "lua",
+  "name": "Luba-Lulua",
+  "iso": "lua"
+ },
+ {
+  "code": "luo",
+  "name": "Luo",
+  "iso": "luo"
+ },
+ {
+  "code": "lus",
+  "name": "Lushai",
+  "iso": "lus"
+ },
+ {
+  "code": "lb",
+  "name": "Luxembourgish",
+  "iso": "ltz"
+ },
+ {
+  "code": "ffm",
+  "name": "Maasina Fulfulde",
+  "iso": "ffm"
+ },
+ {
+  "code": "mde",
+  "name": "Maba (Chad)",
+  "iso": "mde"
+ },
+ {
+  "code": "rup",
+  "name": "Macedo-Romanian",
+  "iso": "rup"
+ },
+ {
+  "code": "mk",
+  "name": "Macedonian",
+  "iso": "mkd"
+ },
+ {
+  "code": "mxu",
+  "name": "Mada (Cameroon)",
+  "iso": "mxu"
+ },
+ {
+  "code": "maf",
+  "name": "Mafa",
+  "iso": "maf"
+ },
+ {
+  "code": "mai",
+  "name": "Maithili",
+  "iso": "mai"
+ },
+ {
+  "code": "ms",
+  "name": "Malay",
+  "iso": "msa"
+ },
+ {
+  "code": "ml",
+  "name": "Malayalam",
+  "iso": "mal"
+ },
+ {
+  "code": "gcc",
+  "name": "Mali",
+  "iso": "gcc"
+ },
+ {
+  "code": "tcf",
+  "name": "Malinaltepec Me'phaa",
+  "iso": "tcf"
+ },
+ {
+  "code": "mt",
+  "name": "Maltese",
+  "iso": "mlt"
+ },
+ {
+  "code": "tbf",
+  "name": "Mandara",
+  "iso": "tbf"
+ },
+ {
+  "code": "mfv",
+  "name": "Mandjak",
+  "iso": "mfv"
+ },
+ {
+  "code": "mqy",
+  "name": "Manggarai",
+  "iso": "mqy"
+ },
+ {
+  "code": "mni",
+  "name": "Manipuri",
+  "iso": "mni"
+ },
+ {
+  "code": "msw",
+  "name": "Mansoanka",
+  "iso": "msw"
+ },
+ {
+  "code": "gv",
+  "name": "Manx",
+  "iso": "glv"
+ },
+ {
+  "code": "mi",
+  "name": "Maori",
+  "iso": "mri"
+ },
+ {
+  "code": "mr",
+  "name": "Marathi",
+  "iso": "mar"
+ },
+ {
+  "code": "mrt",
+  "name": "Marghi Central",
+  "iso": "mrt"
+ },
+ {
+  "code": "mfm",
+  "name": "Marghi South",
+  "iso": "mfm"
+ },
+ {
+  "code": "mrr",
+  "name": "Maria (India)",
+  "iso": "mrr"
+ },
+ {
+  "code": "mve",
+  "name": "Marwari (Pakistan)",
+  "iso": "mve"
+ },
+ {
+  "code": "mcn",
+  "name": "Masana",
+  "iso": "mcn"
+ },
+ {
+  "code": "msh",
+  "name": "Masikoro Malagasy",
+  "iso": "msh"
+ },
+ {
+  "code": "mcf",
+  "name": "Matsés",
+  "iso": "mcf"
+ },
+ {
+  "code": "zpy",
+  "name": "Mazaltepec Zapotec",
+  "iso": "zpy"
+ },
+ {
+  "code": "vmz",
+  "name": "Mazatlán Mazatec",
+  "iso": "vmz"
+ },
+ {
+  "code": "mzl",
+  "name": "Mazatlán Mixe",
+  "iso": "mzl"
+ },
+ {
+  "code": "mfo",
+  "name": "Mbe",
+  "iso": "mfo"
+ },
+ {
+  "code": "mbo",
+  "name": "Mbo (Cameroon)",
+  "iso": "mbo"
+ },
+ {
+  "code": "mdd",
+  "name": "Mbum",
+  "iso": "mdd"
+ },
+ {
+  "code": "byv",
+  "name": "Medumba",
+  "iso": "byv"
+ },
+ {
+  "code": "mek",
+  "name": "Mekeo",
+  "iso": "mek"
+ },
+ {
+  "code": "mer",
+  "name": "Meru",
+  "iso": "mer"
+ },
+ {
+  "code": "acm",
+  "name": "Mesopotamian Arabic",
+  "iso": "acm"
+ },
+ {
+  "code": "mtr",
+  "name": "Mewari",
+  "iso": "mtr"
+ },
+ {
+  "code": "nan",
+  "name": "Min Nan Chinese",
+  "iso": "nan"
+ },
+ {
+  "code": "xmf",
+  "name": "Mingrelian",
+  "iso": "xmf"
+ },
+ {
+  "code": "vmm",
+  "name": "Mitlatongo Mixtec",
+  "iso": "vmm"
+ },
+ {
+  "code": "mkf",
+  "name": "Miya",
+  "iso": "mkf"
+ },
+ {
+  "code": "bri",
+  "name": "Mokpwe",
+  "iso": "bri"
+ },
+ {
+  "code": "mdf",
+  "name": "Moksha",
+  "iso": "mdf"
+ },
+ {
+  "code": "ver",
+  "name": "Mom Jango",
+  "iso": "ver"
+ },
+ {
+  "code": "mn",
+  "name": "Mongolian",
+  "iso": "mon"
+ },
+ {
+  "code": "ary",
+  "name": "Moroccan Arabic",
+  "iso": "ary"
+ },
+ {
+  "code": "meu",
+  "name": "Motu",
+  "iso": "meu"
+ },
+ {
+  "code": "mcx",
+  "name": "Mpiemo",
+  "iso": "mcx"
+ },
+ {
+  "code": "mgg",
+  "name": "Mpumpong",
+  "iso": "mgg"
+ },
+ {
+  "code": "mua",
+  "name": "Mundang",
+  "iso": "mua"
+ },
+ {
+  "code": "mhk",
+  "name": "Mungaka",
+  "iso": "mhk"
+ },
+ {
+  "code": "mse",
+  "name": "Musey",
+  "iso": "mse"
+ },
+ {
+  "code": "mug",
+  "name": "Musgu",
+  "iso": "mug"
+ },
+ {
+  "code": "mui",
+  "name": "Musi",
+  "iso": "mui"
+ },
+ {
+  "code": "mne",
+  "name": "Naba",
+  "iso": "mne"
+ },
+ {
+  "code": "ars",
+  "name": "Najdi Arabic",
+  "iso": "ars"
+ },
+ {
+  "code": "nal",
+  "name": "Nalik",
+  "iso": "nal"
+ },
+ {
+  "code": "nmz",
+  "name": "Nawdm",
+  "iso": "nmz"
+ },
+ {
+  "code": "ng",
+  "name": "Ndonga",
+  "iso": "ndo"
+ },
+ {
+  "code": "nap",
+  "name": "Neapolitan",
+  "iso": "nap"
+ },
+ {
+  "code": "npi",
+  "name": "Nepali",
+  "iso": "npi"
+ },
+ {
+  "code": "nbh",
+  "name": "Ngamo",
+  "iso": "nbh"
+ },
+ {
+  "code": "anc",
+  "name": "Ngas",
+  "iso": "anc"
+ },
+ {
+  "code": "nnh",
+  "name": "Ngiemboon",
+  "iso": "nnh"
+ },
+ {
+  "code": "ngi",
+  "name": "Ngizim",
+  "iso": "ngi"
+ },
+ {
+  "code": "jgo",
+  "name": "Ngomba",
+  "iso": "jgo"
+ },
+ {
+  "code": "nla",
+  "name": "Ngombale",
+  "iso": "nla"
+ },
+ {
+  "code": "fuv",
+  "name": "Nigerian Fulfulde",
+  "iso": "fuv"
+ },
+ {
+  "code": "pcm",
+  "name": "Nigerian Pidgin",
+  "iso": "pcm"
+ },
+ {
+  "code": "noe",
+  "name": "Nimadi",
+  "iso": "noe"
+ },
+ {
+  "code": "fia",
+  "name": "Nobiin",
+  "iso": "fia"
+ },
+ {
+  "code": "ayp",
+  "name": "North Mesopotamian Arabic",
+  "iso": "ayp"
+ },
+ {
+  "code": "max",
+  "name": "North Moluccan Malay",
+  "iso": "max"
+ },
+ {
+  "code": "bmm",
+  "name": "Northern Betsimisaraka Malagasy",
+  "iso": "bmm"
+ },
+ {
+  "code": "hno",
+  "name": "Northern Hindko",
+  "iso": "hno"
+ },
+ {
+  "code": "kmr",
+  "name": "Northern Kurdish",
+  "iso": "kmr"
+ },
+ {
+  "code": "pmq",
+  "name": "Northern Pame",
+  "iso": "pmq"
+ },
+ {
+  "code": "pbu",
+  "name": "Northern Pashto",
+  "iso": "pbu"
+ },
+ {
+  "code": "uzn",
+  "name": "Northern Uzbek",
+  "iso": "uzn"
+ },
+ {
+  "code": "gya",
+  "name": "Northwest Gbaya",
+  "iso": "gya"
+ },
+ {
+  "code": "no",
+  "name": "Norwegian",
+  "iso": "nor"
+ },
+ {
+  "code": "nb",
+  "name": "Norwegian Bokmål",
+  "iso": "nob"
+ },
+ {
+  "code": "nn",
+  "name": "Norwegian Nynorsk",
+  "iso": "nno"
+ },
+ {
+  "code": "ncf",
+  "name": "Notsi",
+  "iso": "ncf"
+ },
+ {
+  "code": "yes",
+  "name": "Nyankpa",
+  "iso": "yes"
+ },
+ {
+  "code": "nyu",
+  "name": "Nyungwe",
+  "iso": "nyu"
+ },
+ {
+  "code": "nja",
+  "name": "Nzanyi",
+  "iso": "nja"
+ },
+ {
+  "code": "hux",
+  "name": "Nüpode Huitoto",
+  "iso": "hux"
+ },
+ {
+  "code": "oc",
+  "name": "Occitan",
+  "iso": "oci"
+ },
+ {
+  "code": "odk",
+  "name": "Od",
+  "iso": "odk"
+ },
+ {
+  "code": "ory",
+  "name": "Odia",
+  "iso": "ory"
+ },
+ {
+  "code": "odu",
+  "name": "Odual",
+  "iso": "odu"
+ },
+ {
+  "code": "acx",
+  "name": "Omani Arabic",
+  "iso": "acx"
+ },
+ {
+  "code": "nlv",
+  "name": "Orizaba Nahuatl",
+  "iso": "nlv"
+ },
+ {
+  "code": "orc",
+  "name": "Orma",
+  "iso": "orc"
+ },
+ {
+  "code": "oru",
+  "name": "Ormuri",
+  "iso": "oru"
+ },
+ {
+  "code": "om",
+  "name": "Oromo",
+  "iso": "orm"
+ },
+ {
+  "code": "phr",
+  "name": "Pahari-Potwari",
+  "iso": "phr"
+ },
+ {
+  "code": "pwn",
+  "name": "Paiwan",
+  "iso": "pwn"
+ },
+ {
+  "code": "pa",
+  "name": "Panjabi",
+  "iso": "pan"
+ },
+ {
+  "code": "pmy",
+  "name": "Papuan Malay",
+  "iso": "pmy"
+ },
+ {
+  "code": "kvx",
+  "name": "Parkari Koli",
+  "iso": "kvx"
+ },
+ {
+  "code": "nso",
+  "name": "Pedi",
+  "iso": "nso"
+ },
+ {
+  "code": "pip",
+  "name": "Pero",
+  "iso": "pip"
+ },
+ {
+  "code": "fa",
+  "name": "Persian",
+  "iso": "fas"
+ },
+ {
+  "code": "pex",
+  "name": "Petats",
+  "iso": "pex"
+ },
+ {
+  "code": "phl",
+  "name": "Phalura",
+  "iso": "phl"
+ },
+ {
+  "code": "pms",
+  "name": "Piemontese",
+  "iso": "pms"
+ },
+ {
+  "code": "piy",
+  "name": "Piya-Kwonci",
+  "iso": "piy"
+ },
+ {
+  "code": "plt",
+  "name": "Plateau Malagasy",
+  "iso": "plt"
+ },
+ {
+  "code": "pl",
+  "name": "Polish",
+  "iso": "pol"
+ },
+ {
+  "code": "poc",
+  "name": "Poqomam",
+  "iso": "poc"
+ },
+ {
+  "code": "pt",
+  "name": "Portuguese",
+  "iso": "por"
+ },
+ {
+  "code": "fuc",
+  "name": "Pulaar",
+  "iso": "fuc"
+ },
+ {
+  "code": "fuf",
+  "name": "Pular",
+  "iso": "fuf"
+ },
+ {
+  "code": "qxp",
+  "name": "Puno Quechua",
+  "iso": "qxp"
+ },
+ {
+  "code": "ps",
+  "name": "Pushto",
+  "iso": "pus"
+ },
+ {
+  "code": "pko",
+  "name": "Pökoot",
+  "iso": "pko"
+ },
+ {
+  "code": "byx",
+  "name": "Qaqet",
+  "iso": "byx"
+ },
+ {
+  "code": "chq",
+  "name": "Quiotepec Chinantec",
+  "iso": "chq"
+ },
+ {
+  "code": "thr",
+  "name": "Rana Tharu",
+  "iso": "thr"
+ },
+ {
+  "code": "lag",
+  "name": "Rangi",
+  "iso": "lag"
+ },
+ {
+  "code": "kyx",
+  "name": "Rapoisi",
+  "iso": "kyx"
+ },
+ {
+  "code": "rth",
+  "name": "Ratahan",
+  "iso": "rth"
+ },
+ {
+  "code": "zor",
+  "name": "Rayón Zoque",
+  "iso": "zor"
+ },
+ {
+  "code": "ro",
+  "name": "Romanian",
+  "iso": "ron"
+ },
+ {
+  "code": "rm",
+  "name": "Romansh",
+  "iso": "roh"
+ },
+ {
+  "code": "rof",
+  "name": "Rombo",
+  "iso": "rof"
+ },
+ {
+  "code": "roo",
+  "name": "Rotokas",
+  "iso": "roo"
+ },
+ {
+  "code": "dru",
+  "name": "Rukai",
+  "iso": "dru"
+ },
+ {
+  "code": "ru",
+  "name": "Russian",
+  "iso": "rus"
+ },
+ {
+  "code": "quv",
+  "name": "Sacapulteco",
+  "iso": "quv"
+ },
+ {
+  "code": "aec",
+  "name": "Saidi Arabic",
+  "iso": "aec"
+ },
+ {
+  "code": "skg",
+  "name": "Sakalava Malagasy",
+  "iso": "skg"
+ },
+ {
+  "code": "szy",
+  "name": "Sakizaya",
+  "iso": "szy"
+ },
+ {
+  "code": "sau",
+  "name": "Saleman",
+  "iso": "sau"
+ },
+ {
+  "code": "ccg",
+  "name": "Samba Daka",
+  "iso": "ccg"
+ },
+ {
+  "code": "ndi",
+  "name": "Samba Leko",
+  "iso": "ndi"
+ },
+ {
+  "code": "pow",
+  "name": "San Felipe Otlaltepec Popoloca",
+  "iso": "pow"
+ },
+ {
+  "code": "hue",
+  "name": "San Francisco Del Mar Huave",
+  "iso": "hue"
+ },
+ {
+  "code": "poe",
+  "name": "San Juan Atzingo Popoloca",
+  "iso": "poe"
+ },
+ {
+  "code": "trq",
+  "name": "San Martín Itunyoso Triqui",
+  "iso": "trq"
+ },
+ {
+  "code": "mig",
+  "name": "San Miguel El Grande Mixtec",
+  "iso": "mig"
+ },
+ {
+  "code": "ssi",
+  "name": "Sansi",
+  "iso": "ssi"
+ },
+ {
+  "code": "sa",
+  "name": "Sanskrit",
+  "iso": "san"
+ },
+ {
+  "code": "qxt",
+  "name": "Santa Ana de Tusi Pasco Quechua",
+  "iso": "qxt"
+ },
+ {
+  "code": "ztn",
+  "name": "Santa Catarina Albarradas Zapotec",
+  "iso": "ztn"
+ },
+ {
+  "code": "sat",
+  "name": "Santali",
+  "iso": "sat"
+ },
+ {
+  "code": "qus",
+  "name": "Santiago del Estero Quichua",
+  "iso": "qus"
+ },
+ {
+  "code": "sps",
+  "name": "Saposa",
+  "iso": "sps"
+ },
+ {
+  "code": "skr",
+  "name": "Saraiki",
+  "iso": "skr"
+ },
+ {
+  "code": "sc",
+  "name": "Sardinian",
+  "iso": "srd"
+ },
+ {
+  "code": "say",
+  "name": "Saya",
+  "iso": "say"
+ },
+ {
+  "code": "trv",
+  "name": "Sediq",
+  "iso": "trv"
+ },
+ {
+  "code": "sr",
+  "name": "Serbian",
+  "iso": "srp"
+ },
+ {
+  "code": "sei",
+  "name": "Seri",
+  "iso": "sei"
+ },
+ {
+  "code": "scl",
+  "name": "Shina",
+  "iso": "scl"
+ },
+ {
+  "code": "sn",
+  "name": "Shona",
+  "iso": "sna"
+ },
+ {
+  "code": "sjr",
+  "name": "Siar-Lak",
+  "iso": "sjr"
+ },
+ {
+  "code": "nco",
+  "name": "Sibe",
+  "iso": "nco"
+ },
+ {
+  "code": "scn",
+  "name": "Sicilian",
+  "iso": "scn"
+ },
+ {
+  "code": "qws",
+  "name": "Sihuas Ancash Quechua",
+  "iso": "qws"
+ },
+ {
+  "code": "sip",
+  "name": "Sikkimese",
+  "iso": "sip"
+ },
+ {
+  "code": "snc",
+  "name": "Sinaugoro",
+  "iso": "snc"
+ },
+ {
+  "code": "sd",
+  "name": "Sindhi",
+  "iso": "snd"
+ },
+ {
+  "code": "sbn",
+  "name": "Sindhi Bhil",
+  "iso": "sbn"
+ },
+ {
+  "code": "si",
+  "name": "Sinhala",
+  "iso": "sin"
+ },
+ {
+  "code": "xti",
+  "name": "Sinicahua Mixtec",
+  "iso": "xti"
+ },
+ {
+  "code": "qum",
+  "name": "Sipacapense",
+  "iso": "qum"
+ },
+ {
+  "code": "siw",
+  "name": "Siwai",
+  "iso": "siw"
+ },
+ {
+  "code": "sk",
+  "name": "Slovak",
+  "iso": "slk"
+ },
+ {
+  "code": "sl",
+  "name": "Slovenian",
+  "iso": "slv"
+ },
+ {
+  "code": "sol",
+  "name": "Solos",
+  "iso": "sol"
+ },
+ {
+  "code": "so",
+  "name": "Somali",
+  "iso": "som"
+ },
+ {
+  "code": "snk",
+  "name": "Soninke",
+  "iso": "snk"
+ },
+ {
+  "code": "giz",
+  "name": "South Giziga",
+  "iso": "giz"
+ },
+ {
+  "code": "cpy",
+  "name": "South Ucayali Ashéninka",
+  "iso": "cpy"
+ },
+ {
+  "code": "mxy",
+  "name": "Southeastern Nochixtlán Mixtec",
+  "iso": "mxy"
+ },
+ {
+  "code": "bzc",
+  "name": "Southern Betsimisaraka Malagasy",
+  "iso": "bzc"
+ },
+ {
+  "code": "pbt",
+  "name": "Southern Pashto",
+  "iso": "pbt"
+ },
+ {
+  "code": "qup",
+  "name": "Southern Pastaza Quechua",
+  "iso": "qup"
+ },
+ {
+  "code": "vmp",
+  "name": "Soyaltepec Mazatec",
+  "iso": "vmp"
+ },
+ {
+  "code": "es",
+  "name": "Spanish",
+  "iso": "spa"
+ },
+ {
+  "code": "arb",
+  "name": "Standard Arabic",
+  "iso": "arb"
+ },
+ {
+  "code": "zgh",
+  "name": "Standard Moroccan Tamazight",
+  "iso": "zgh"
+ },
+ {
+  "code": "apd",
+  "name": "Sudanese Arabic",
+  "iso": "apd"
+ },
+ {
+  "code": "sua",
+  "name": "Sulka",
+  "iso": "sua"
+ },
+ {
+  "code": "sva",
+  "name": "Svan",
+  "iso": "sva"
+ },
+ {
+  "code": "sw",
+  "name": "Swahili",
+  "iso": "swa"
+ },
+ {
+  "code": "sv",
+  "name": "Swedish",
+  "iso": "swe"
+ },
+ {
+  "code": "rob",
+  "name": "Tae'",
+  "iso": "rob"
+ },
+ {
+  "code": "thv",
+  "name": "Tahaggart Tamahaq",
+  "iso": "thv"
+ },
+ {
+  "code": "dav",
+  "name": "Taita",
+  "iso": "dav"
+ },
+ {
+  "code": "tg",
+  "name": "Tajik",
+  "iso": "tgk"
+ },
+ {
+  "code": "ta",
+  "name": "Tamil",
+  "iso": "tam"
+ },
+ {
+  "code": "tdx",
+  "name": "Tandroy-Mahafaly Malagasy",
+  "iso": "tdx"
+ },
+ {
+  "code": "tan",
+  "name": "Tangale",
+  "iso": "tan"
+ },
+ {
+  "code": "txy",
+  "name": "Tanosy Malagasy",
+  "iso": "txy"
+ },
+ {
+  "code": "yer",
+  "name": "Tarok",
+  "iso": "yer"
+ },
+ {
+  "code": "tt",
+  "name": "Tatar",
+  "iso": "tat"
+ },
+ {
+  "code": "tuq",
+  "name": "Tedaga",
+  "iso": "tuq"
+ },
+ {
+  "code": "te",
+  "name": "Telugu",
+  "iso": "tel"
+ },
+ {
+  "code": "kdh",
+  "name": "Tem",
+  "iso": "kdh"
+ },
+ {
+  "code": "tio",
+  "name": "Teop",
+  "iso": "tio"
+ },
+ {
+  "code": "cux",
+  "name": "Tepeuxila Cuicatec",
+  "iso": "cux"
+ },
+ {
+  "code": "cte",
+  "name": "Tepinapa Chinantec",
+  "iso": "cte"
+ },
+ {
+  "code": "ttr",
+  "name": "Tera",
+  "iso": "ttr"
+ },
+ {
+  "code": "buo",
+  "name": "Terei",
+  "iso": "buo"
+ },
+ {
+  "code": "twu",
+  "name": "Termanu",
+  "iso": "twu"
+ },
+ {
+  "code": "tkg",
+  "name": "Tesaka Malagasy",
+  "iso": "tkg"
+ },
+ {
+  "code": "nhg",
+  "name": "Tetelcingo Nahuatl",
+  "iso": "nhg"
+ },
+ {
+  "code": "cut",
+  "name": "Teutila Cuicatec",
+  "iso": "cut"
+ },
+ {
+  "code": "th",
+  "name": "Thai",
+  "iso": "tha"
+ },
+ {
+  "code": "bo",
+  "name": "Tibetan",
+  "iso": "bod"
+ },
+ {
+  "code": "mtx",
+  "name": "Tidaá Mixtec",
+  "iso": "mtx"
+ },
+ {
+  "code": "tvo",
+  "name": "Tidore",
+  "iso": "tvo"
+ },
+ {
+  "code": "tgc",
+  "name": "Tigak",
+  "iso": "tgc"
+ },
+ {
+  "code": "tig",
+  "name": "Tigre",
+  "iso": "tig"
+ },
+ {
+  "code": "ti",
+  "name": "Tigrinya",
+  "iso": "tir"
+ },
+ {
+  "code": "zts",
+  "name": "Tilquiapan Zapotec",
+  "iso": "zts"
+ },
+ {
+  "code": "tpz",
+  "name": "Tinputz",
+  "iso": "tpz"
+ },
+ {
+  "code": "tpl",
+  "name": "Tlacoapa Me'phaa",
+  "iso": "tpl"
+ },
+ {
+  "code": "ctl",
+  "name": "Tlacoatzintepec Chinantec",
+  "iso": "ctl"
+ },
+ {
+  "code": "tli",
+  "name": "Tlingit",
+  "iso": "tli"
+ },
+ {
+  "code": "tok",
+  "name": "Toki Pona",
+  "iso": "tok"
+ },
+ {
+  "code": "tqp",
+  "name": "Tomoip",
+  "iso": "tqp"
+ },
+ {
+  "code": "tdn",
+  "name": "Tondano",
+  "iso": "tdn"
+ },
+ {
+  "code": "txs",
+  "name": "Tonsea",
+  "iso": "txs"
+ },
+ {
+  "code": "ttj",
+  "name": "Tooro",
+  "iso": "ttj"
+ },
+ {
+  "code": "ttu",
+  "name": "Torau",
+  "iso": "ttu"
+ },
+ {
+  "code": "trw",
+  "name": "Torwali",
+  "iso": "trw"
+ },
+ {
+  "code": "xmw",
+  "name": "Tsimihety Malagasy",
+  "iso": "xmw"
+ },
+ {
+  "code": "lto",
+  "name": "Tsotso",
+  "iso": "lto"
+ },
+ {
+  "code": "tn",
+  "name": "Tswana",
+  "iso": "tsn"
+ },
+ {
+  "code": "tuy",
+  "name": "Tugen",
+  "iso": "tuy"
+ },
+ {
+  "code": "bag",
+  "name": "Tuki",
+  "iso": "bag"
+ },
+ {
+  "code": "tul",
+  "name": "Tula",
+  "iso": "tul"
+ },
+ {
+  "code": "tcy",
+  "name": "Tulu",
+  "iso": "tcy"
+ },
+ {
+  "code": "tvu",
+  "name": "Tunen",
+  "iso": "tvu"
+ },
+ {
+  "code": "lcm",
+  "name": "Tungag",
+  "iso": "lcm"
+ },
+ {
+  "code": "aeb",
+  "name": "Tunisian Arabic",
+  "iso": "aeb"
+ },
+ {
+  "code": "tui",
+  "name": "Tupuri",
+  "iso": "tui"
+ },
+ {
+  "code": "tuv",
+  "name": "Turkana",
+  "iso": "tuv"
+ },
+ {
+  "code": "tr",
+  "name": "Turkish",
+  "iso": "tur"
+ },
+ {
+  "code": "tk",
+  "name": "Turkmen",
+  "iso": "tuk"
+ },
+ {
+  "code": "mtu",
+  "name": "Tututepec Mixtec",
+  "iso": "mtu"
+ },
+ {
+  "code": "tw",
+  "name": "Twi",
+  "iso": "twi"
+ },
+ {
+  "code": "byc",
+  "name": "Ubaghara",
+  "iso": "byc"
+ },
+ {
+  "code": "ug",
+  "name": "Uighur",
+  "iso": "uig"
+ },
+ {
+  "code": "uk",
+  "name": "Ukrainian",
+  "iso": "ukr"
+ },
+ {
+  "code": "umb",
+  "name": "Umbundu",
+  "iso": "umb"
+ },
+ {
+  "code": "hsb",
+  "name": "Upper Sorbian",
+  "iso": "hsb"
+ },
+ {
+  "code": "ur",
+  "name": "Urdu",
+  "iso": "urd"
+ },
+ {
+  "code": "ush",
+  "name": "Ushojo",
+  "iso": "ush"
+ },
+ {
+  "code": "uz",
+  "name": "Uzbek",
+  "iso": "uzb"
+ },
+ {
+  "code": "vai",
+  "name": "Vai",
+  "iso": "vai"
+ },
+ {
+  "code": "vi",
+  "name": "Vietnamese",
+  "iso": "vie"
+ },
+ {
+  "code": "vot",
+  "name": "Votic",
+  "iso": "vot"
+ },
+ {
+  "code": "vro",
+  "name": "Võro",
+  "iso": "vro"
+ },
+ {
+  "code": "wci",
+  "name": "Waci Gbe",
+  "iso": "wci"
+ },
+ {
+  "code": "kxp",
+  "name": "Wadiyara Koli",
+  "iso": "kxp"
+ },
+ {
+  "code": "wja",
+  "name": "Waja",
+  "iso": "wja"
+ },
+ {
+  "code": "wbl",
+  "name": "Wakhi",
+  "iso": "wbl"
+ },
+ {
+  "code": "lwg",
+  "name": "Wanga",
+  "iso": "lwg"
+ },
+ {
+  "code": "juk",
+  "name": "Wapan",
+  "iso": "juk"
+ },
+ {
+  "code": "wji",
+  "name": "Warji",
+  "iso": "wji"
+ },
+ {
+  "code": "cy",
+  "name": "Welsh",
+  "iso": "cym"
+ },
+ {
+  "code": "weo",
+  "name": "Wemale",
+  "iso": "weo"
+ },
+ {
+  "code": "fy",
+  "name": "Western Frisian",
+  "iso": "fry"
+ },
+ {
+  "code": "pua",
+  "name": "Western Highland Purepecha",
+  "iso": "pua"
+ },
+ {
+  "code": "jmx",
+  "name": "Western Juxtlahuaca Mixtec",
+  "iso": "jmx"
+ },
+ {
+  "code": "mlq",
+  "name": "Western Maninkakan",
+  "iso": "mlq"
+ },
+ {
+  "code": "mrj",
+  "name": "Western Mari",
+  "iso": "mrj"
+ },
+ {
+  "code": "fuh",
+  "name": "Western Niger Fulfulde",
+  "iso": "fuh"
+ },
+ {
+  "code": "pnb",
+  "name": "Western Panjabi",
+  "iso": "pnb"
+ },
+ {
+  "code": "wo",
+  "name": "Wolof",
+  "iso": "wol"
+ },
+ {
+  "code": "udl",
+  "name": "Wuzlam",
+  "iso": "udl"
+ },
+ {
+  "code": "ztg",
+  "name": "Xanaguía Zapotec",
+  "iso": "ztg"
+ },
+ {
+  "code": "xh",
+  "name": "Xhosa",
+  "iso": "xho"
+ },
+ {
+  "code": "ekr",
+  "name": "Yace",
+  "iso": "ekr"
+ },
+ {
+  "code": "sah",
+  "name": "Yakut",
+  "iso": "sah"
+ },
+ {
+  "code": "jal",
+  "name": "Yalahatan",
+  "iso": "jal"
+ },
+ {
+  "code": "qur",
+  "name": "Yanahuanca Pasco Quechua",
+  "iso": "qur"
+ },
+ {
+  "code": "yav",
+  "name": "Yangben",
+  "iso": "yav"
+ },
+ {
+  "code": "yaq",
+  "name": "Yaqui",
+  "iso": "yaq"
+ },
+ {
+  "code": "qux",
+  "name": "Yauyos Quechua",
+  "iso": "qux"
+ },
+ {
+  "code": "ets",
+  "name": "Yekhee",
+  "iso": "ets"
+ },
+ {
+  "code": "yi",
+  "name": "Yiddish",
+  "iso": "yid"
+ },
+ {
+  "code": "ydg",
+  "name": "Yidgha",
+  "iso": "ydg"
+ },
+ {
+  "code": "yo",
+  "name": "Yoruba",
+  "iso": "yor"
+ },
+ {
+  "code": "mab",
+  "name": "Yutanduchi Mixtec",
+  "iso": "mab"
+ },
+ {
+  "code": "nhi",
+  "name": "Zacatlán-Ahuacatlán-Tepetzintla Nahuatl",
+  "iso": "nhi"
+ },
+ {
+  "code": "dje",
+  "name": "Zarma",
+  "iso": "dje"
+ },
+ {
+  "code": "zza",
+  "name": "Zaza",
+  "iso": "zza"
+ },
+ {
+  "code": "zu",
+  "name": "Zulu",
+  "iso": "zul"
+ },
+ {
+  "code": "aom",
+  "name": "Ömie",
+  "iso": "aom"
+ }
+]
