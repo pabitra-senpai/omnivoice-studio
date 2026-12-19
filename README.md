@@ -219,8 +219,17 @@ The notebooks install the stack documented by upstream OmniVoice:
 ```bash
 pip install torch==2.8.0+cu128 torchaudio==2.8.0+cu128 \
   --extra-index-url https://download.pytorch.org/whl/cu128
+# Colab/Kaggle often ship a torchvision built for a different torch; force the match:
+pip install --force-reinstall --no-deps torchvision==0.23.0+cu128 \
+  --extra-index-url https://download.pytorch.org/whl/cu128
 pip install "omnivoice[tn]"
 ```
+
+**Troubleshooting `operator torchvision::nms does not exist`:** this means torchvision was compiled
+for a different torch version. Run the `torchvision==0.23.0+cu128` command above, then **restart the
+runtime** (Colab: Runtime ▸ Restart session; Kaggle: restart kernel) and continue from the
+configuration cell. The notebooks now install this matching wheel automatically and verify
+`torchvision.ops.nms` after installation.
 
 The upstream README does **not** state a specific VRAM requirement; the notebooks target a
 16 GB T4 because that is the common free GPU, not because a fit was verified here. Check peak
@@ -344,7 +353,7 @@ Verified locally on 2026-12-19 (Termux, Python 3.14, Node 24) in **MOCK mode**:
 
 **Not verified here (honest gaps):**
 
-- Installing `torch 2.8.0+cu128` / `omnivoice[tn]`, loading real weights, or running GPU/CPU/MPS
+- Installing `torch 2.8.0+cu128` / `torchvision 0.23.0+cu128` / `omnivoice[tn]`, loading real weights, or running GPU/CPU/MPS
   inference.
 - Executing the Colab or Kaggle notebooks, the `cloudflared` tunnel, or live Whisper
   auto-transcription. Treat the first live notebook run as needing normal troubleshooting

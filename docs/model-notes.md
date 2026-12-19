@@ -44,6 +44,23 @@ pip install omnivoice
 pip install "omnivoice[tn]"
 ```
 
+**torchvision pairing (notebook fix, added 2026-12-19):** a Colab run on Python 3.13
+raised `RuntimeError: operator torchvision::nms does not exist`, followed by a
+`transformers` import failure for `HiggsAudioV2TokenizerModel`. That error means the
+runtime's torchvision was built against a different torch than the installed
+`2.8.0+cu128`. The matching official wheel is
+`torchvision==0.23.0+cu128` (cp313 manylinux wheel confirmed on the PyTorch cu128
+index). Both notebooks now force-install it and then check
+`from torchvision.ops import nms`:
+
+```bash
+pip install --force-reinstall --no-deps torchvision==0.23.0+cu128 --extra-index-url https://download.pytorch.org/whl/cu128
+```
+
+After running that repair manually, restart the runtime before importing torch or
+omnivoice again. This pairing check was verified against the package index, but the
+full Colab run after the fix was not re-executed in this Termux environment.
+
 Upstream also documents `pip install git+https://github.com/k2-fsa/OmniVoice.git`
 and `uv sync`. Apple Silicon uses `device_map="mps"`; Intel Arc XPU uses
 `device_map="xpu"` (FlashAttention is unavailable on XPU and falls back to SDPA).
@@ -295,7 +312,7 @@ Locally executed and passing on 2026-12-19 (Termux, Python 3.14, Node 24):
 
 Not verified by this project (honest gaps):
 
-- Installing `torch 2.8.0+cu128`, `omnivoice[tn]` and running real GPU/CPU/MPS
+- Installing `torch 2.8.0+cu128`, `torchvision 0.23.0+cu128`, `omnivoice[tn]` and running real GPU/CPU/MPS
   inference.
 - Running the Colab or Kaggle notebooks, the cloudflared tunnel, or Whisper
   auto-transcription.
